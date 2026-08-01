@@ -1,3 +1,4 @@
+[English](README.md) | [Español](README.es.md)
 
 # Hola, soy Israel Casado
 
