@@ -1,3 +1,6 @@
+# Hola, soy Israel Casado
+
+Desarrollador de software especializado en .NET, Angular, automatización e inteligencia artificial.
 
 Soy desarrollador de software especializado principalmente en C#, .NET y Angular. En mi trabajo diario desarrollo y mantengo aplicaciones web, APIs, servicios de Windows y aplicaciones de escritorio que se utilizan en entornos industriales y procesos de producción.
 
