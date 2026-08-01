@@ -1,3 +1,5 @@
+[English](README.md) | [Español](README.es.md)
+
 # Hi, I'm Israel Casado
 
 Software developer specializing in .NET, Angular, automation, and artificial intelligence.
