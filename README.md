@@ -1,13 +1,13 @@
-# Hola, soy Israel Casado
+# Hi, I'm Israel Casado
 
-Desarrollador de software especializado en .NET, Angular, automatización e inteligencia artificial.
+Software developer specializing in .NET, Angular, automation, and artificial intelligence.
 
-Soy desarrollador de software especializado principalmente en C#, .NET y Angular. En mi trabajo diario desarrollo y mantengo aplicaciones web, APIs, servicios de Windows y aplicaciones de escritorio que se utilizan en entornos industriales y procesos de producción.
+I’m a software developer mainly focused on C#, .NET, and Angular. In my day-to-day work, I build and maintain web applications, APIs, Windows services, and desktop applications used in industrial environments and production processes.
 
-He trabajado tanto creando proyectos desde cero como haciéndome cargo de aplicaciones que ya llevaban tiempo funcionando. Esto último me ha enseñado bastante sobre cómo entender código ajeno, localizar problemas, corregir errores sin romper lo que ya funciona y modernizar aplicaciones poco a poco.
+I’ve worked both on projects built from scratch and on existing applications that had already been running for years. Working with legacy applications has taught me how to understand someone else’s code, identify problems, fix bugs without breaking what already works, and gradually modernize a system.
 
-Actualmente trabajo con tecnologías como .NET, ASP.NET Core, Angular, SQL Server, Entity Framework, Docker, IIS y Azure. También me interesa especialmente la automatización de procesos y la integración de inteligencia artificial en aplicaciones reales. Estoy desarrollando soluciones con agentes de IA, modelos de lenguaje, Ollama, APIs y herramientas como n8n.
+I currently work with technologies such as .NET, ASP.NET Core, Angular, SQL Server, Entity Framework, Docker, IIS, and Azure. I’m also particularly interested in process automation and the integration of artificial intelligence into real-world applications. I build solutions using AI agents, language models, Ollama, APIs, and tools such as n8n.
 
-Antes de dedicarme al desarrollo de software trabajé durante muchos años en electrónica, mantenimiento industrial y asistencia técnica. Creo que esa experiencia me ayuda a afrontar los proyectos de una forma bastante práctica: entender primero el problema, buscar dónde está fallando realmente y desarrollar una solución que resulte útil para las personas que van a trabajar con ella.
+Before moving into software development, I spent many years working in electronics, industrial maintenance, and technical support. I believe that experience helps me approach software projects in a practical way: first understanding the real problem, finding where things are actually going wrong, and then building a solution that is genuinely useful for the people who will use it.
 
-En este perfil voy compartiendo proyectos personales, pruebas con nuevas tecnologías y algunas de las herramientas que desarrollo para aprender, automatizar tareas o resolver necesidades concretas.
+On this profile, I share personal projects, experiments with new technologies, and some of the tools I build to learn, automate tasks, or solve specific problems.
